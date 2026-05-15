@@ -12,5 +12,4 @@ PRODUCT_PACKAGES += \
     WallpaperEmojiPrebuilt-foldable-wallpaper \
     PixelLiveWallpaperPrebuilt-26000013 \
     WallpaperEffect \
-    MagicPortraitWallpapers \
-    WallpaperPickerGoogleRelease
+    MagicPortraitWallpapers
